@@ -1,14 +1,19 @@
-# AssureCompare
+# Assure Compare
 
 Home insurance comparison website: find the right policy in a few clicks.
 
+**[Open the live demo](https://ghostland-dev.github.io/assure-compare/)**
+
+![Screenshot of Assure Compare](docs/screenshot.png)
+
+The interface is in French. This is a front-end prototype: the names, figures and offers on its pages are sample data.
+
 ## Features
 
-- Insurance offer comparison
+- Comparison of insurance offers
 - FAQ, contact and legal pages
-- Responsive UI
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -18,7 +23,7 @@ Home insurance comparison website: find the right policy in a few clicks.
 - TanStack Query
 - React Router
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/assure-compare.git
@@ -33,15 +38,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fassure-compare)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
